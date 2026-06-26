@@ -1,0 +1,6 @@
+__pycache__/
+*.db
+.env
+.idea/
+.vscode/
+database/*.db
